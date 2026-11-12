@@ -1,5 +1,10 @@
 # Sound BlasterX G6 — Reverse Engineering Findings
 
+> **Disclaimer:** This is an independent research and interoperability project. It is not
+> affiliated with, endorsed by, or sponsored by Creative Technology Ltd. Sound Blaster and
+> Sound BlasterX are trademarks of Creative Technology Ltd. No proprietary firmware or
+> driver binaries are distributed in this repository.
+
 > Plain-language version. For the full technical report with every address and
 > code citation, see [`REPORT.md`](REPORT.md). Analysis notebook with raw
 > findings: [`docs/fw_notes.md`](docs/fw_notes.md).
