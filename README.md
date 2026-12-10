@@ -1,5 +1,12 @@
 # Sound BlasterX G6 — Reverse Engineering Findings
 
+> **Unofficial mirror:** This repository is an unofficial mirror of
+> [HyperRamzey/g6-re](https://github.com/HyperRamzey/g6-re).
+> The original upstream repository is currently unavailable.
+>
+> Original commit history, authorship information, and licensing notices
+> have been preserved.
+
 > **Disclaimer:** This is an independent research and interoperability project. It is not
 > affiliated with, endorsed by, or sponsored by Creative Technology Ltd. Sound Blaster and
 > Sound BlasterX are trademarks of Creative Technology Ltd. No proprietary firmware or
